@@ -1,12 +1,14 @@
 import { effect, signal } from "@preact/signals";
 
+const yomitanVersion = signal("");
+
 export function YomitanVersion() {
-  let yomitanVersion = signal("");
-  const fetchVersion = effect(() => {
+  effect(() => {
     fetch("http://localhost:19633/yomitanVersion", { method: "POST" })
       .then((res) => res.json())
-      .then((body) => (yomitanVersion.value = body.version));
+      .then((body) => (yomitanVersion.value = body.version))
+      .catch(() => (yomitanVersion.value = "Unknown"));
   });
-  fetchVersion();
+
   return <p>Yomitan version: {yomitanVersion}</p>;
 }
