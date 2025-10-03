@@ -1,10 +1,14 @@
+import { FileUpload } from "./file-upload.component";
 import { YomitanVersion } from "./yomitan-version.component";
 
 export function MainPage() {
   return (
-    <div>
-      <h1>Yomitan Bulk Lookup</h1>
-      <YomitanVersion />
-    </div>
+    <main>
+      <header>
+        <h1>Kindle Bulk Lookup</h1>
+        <YomitanVersion />
+      </header>
+      <FileUpload />
+    </main>
   );
 }
