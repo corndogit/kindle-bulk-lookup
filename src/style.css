@@ -36,6 +36,10 @@ img:hover {
   filter: drop-shadow(0 0 2em #673ab8aa);
 }
 
+#page-title-input {
+  margin: 0.5rem 0;
+}
+
 .resource {
   padding: 0.75rem 1.5rem;
   border-radius: 0.5rem;
