@@ -1,6 +1,13 @@
-# yomitan-bulk-lookup
+# Kindle Bulk Lookup
 
-A webpage for looking up lots of words in Yomitan dictionaries via the Yomitan API.
+A very simple webpage for looking up lots of words in Yomitan dictionaries via the Yomitan API.
+
+This page can parse a highlights file created when highlighting words on the Kindle eReader, extracting lines containing
+highlighted words or phrases and rendering them on the page. The aim is to make it easier to look up words and make Anki cards more easily with Yomitan.
+
+Connectivity to a locally hosted Yomitan API server is possible, and planned future functionality such as showing definitions and frequency is being planned.
+
+![screenshot](/.github/assets/screenshot.png)
 
 ## Getting Started
 
